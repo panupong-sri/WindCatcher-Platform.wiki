@@ -1,0 +1,1 @@
+[Open WindCatcher](https://windcatcher-platform.vercel.app) · [Code](https://github.com/panupong-sri/WindCatcher-Platform) · [Data sources](https://windcatcher-platform.vercel.app/#sources) · MIT License
